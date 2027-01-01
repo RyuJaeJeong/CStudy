@@ -9,6 +9,11 @@ int main(void)
 
     scanf("%d", &a);
     printf("입력한 값 : %d\n", a);
+
+    short sh;
+    scanf("%hd", &sh);
+    printf("입력한 값 : %d\n", sh);
+
     
     return 0;
 }
